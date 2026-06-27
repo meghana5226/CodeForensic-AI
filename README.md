@@ -1,4 +1,3 @@
-````markdown
 # CodeForensic AI
 
 <p align="center">
@@ -69,7 +68,6 @@ Patch Generation
         │
         ▼
 Engineering Report
-````
 
 ---
 
